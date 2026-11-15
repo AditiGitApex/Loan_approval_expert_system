@@ -1,3 +1,2 @@
 streamlit
-node js
-python
+pandas
